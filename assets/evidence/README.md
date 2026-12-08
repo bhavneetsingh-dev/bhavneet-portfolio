@@ -1,39 +1,14 @@
-# Project evidence upload guide
+# Selected project evidence
 
-The portfolio is public. Upload only material approved for public disclosure. Remove customer and employee records, personal details, order numbers, internal addresses, credentials and other confidential data before upload. Never upload immigration or identity documents. Do not upload source code that belongs to an employer.
+Only two featured projects display screenshot galleries. P01 uses two PNG slots and P07 uses four. The other seven projects are narrative case studies.
 
-## Upload screenshots
+| File | Caption subject |
+|---|---|
+| p01-01.png | Existing operational time-card source interface (context only) |
+| p01-02.png | Daily combined department report and automated email |
+| p07-01.png | Plate request submission form |
+| p07-02.png | Plate management dashboard |
+| p07-03.png | Approval notification |
+| p07-04.png | Daily plate-order report |
 
-1. Export genuine, approved screenshots as PNG files.
-2. Name them using the table below. Each project supports six slots (01 through 06).
-3. In this directory on GitHub, select Add file → Upload files. Select the PNGs and commit the changes to main.
-4. Open the portfolio website, expand the corresponding technical case study and check the Project evidence gallery. Uploaded images are displayed automatically; clicking opens the original image.
-
-| Project | Filename examples |
-| --- | --- |
-| 01 Production reporting | p01-01.png, p01-02.png |
-| 02 Employee leave management | p02-01.png, p02-02.png |
-| 03 Work order management | p03-01.png, p03-02.png |
-| 04 Warehouse traceability | p04-01.png, p04-02.png |
-| 05 Digital quality assurance | p05-01.png, p05-02.png |
-| 06 ERP integration | p06-01.png, p06-02.png |
-| 07 Printing plate request | p07-01.png, p07-02.png |
-| 08 Shipment management | p08-01.png, p08-02.png |
-| 09 Mobile LMS internship | p09-01.png, p09-02.png |
-
-## Optional captions
-
-Edit captions.json in this same directory. Add entries using the exact filenames. Example format (illustrative only; describe the actual image):
-
-```json
-{
-  "p01-01.png": "Operator data-entry interface — approved screenshot with identifying details removed.",
-  "p01-02.png": "Production report filtered by a selected date range."
-}
-```
-
-Without a custom caption, the gallery displays a generic evidence number. Do not use captions that claim a screenshot proves authorship or a specific development date unless independently substantiated.
-
-## Notes
-
-The gallery checks for up to six PNG files for each project when its case study is opened. Missing images are omitted. JPG files must be converted to PNG, not simply renamed. GitHub Pages deployment must be enabled and may take time to reflect changes. Refresh the page after deployment. Verify the final public page before sharing its link.
+Review the redacted copies and obtain authorization before uploading. This public repository must not contain unredacted customer, employee, production or infrastructure information. Upload the six approved PNGs to this directory via Add file → Upload files and commit to main. Do not upload the ZIP itself. The website loads these filenames automatically; captions are stored in captions.json. Missing images are omitted. Verify the deployed site after uploading. Screenshots illustrate application functionality; they do not independently establish authorship or original development dates.
