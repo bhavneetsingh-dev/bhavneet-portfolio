@@ -15,7 +15,7 @@ Full-stack software development, enterprise data integration and manufacturing w
 
 ## Project case studies
 
-P01 and P07 are the selected projects for detailed evidence. All other projects are narrative technical case studies. See the website for the expanded backend workflows and captioned galleries.
+The website separates **P01 and P07 — featured projects with test-evidence galleries** from **seven additional narrative technical case studies**. The screenshots supplied for the featured projects are test captures; identifying fields are masked in public copies. Test captures demonstrate functionality, not actual production volumes or dates of original development. See the website for expanded backend workflows and captioned galleries.
 
 ### 01. Production line reporting
 
@@ -184,6 +184,10 @@ P01 and P07 are the selected projects for detailed evidence. All other projects 
 **Competencies:** Visual Studio · Android SDK · PostgreSQL · Application development
 
 
+
+## Server-side execution and automation
+
+The portfolio describes the application, relational database and scheduled processing layers at a conceptual level. User workstations interact with the applications while server-side workflows retrieve data, prepare reports and distribute email attachments. Infrastructure photos, internal addresses, credentials and physical server identifiers are not included.
 
 ## Technical competencies
 
