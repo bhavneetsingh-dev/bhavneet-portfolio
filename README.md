@@ -32,7 +32,7 @@ Full-stack software development, enterprise data integration and manufacturing w
 
 **Competencies:** Application development · SQL · Reporting logic · Data validation
 
-**Evidence:** Not published. Suitable supporting material: Approved operator entry screen and corresponding generated report.
+**Evidence:** See the corresponding gallery on the portfolio website for any authorized images. Suggested supporting material: Approved operator entry screen and corresponding generated report.
 
 ### 02. Employee leave management
 
@@ -51,7 +51,7 @@ Full-stack software development, enterprise data integration and manufacturing w
 
 **Competencies:** Frontend · Backend logic · Relational data · Notifications
 
-**Evidence:** Not published. Suitable supporting material: Approved, anonymized calendar or reporting screen.
+**Evidence:** See the corresponding gallery on the portfolio website for any authorized images. Suggested supporting material: Approved, anonymized calendar or reporting screen.
 
 ### 03. Work order management & analytics
 
@@ -70,7 +70,7 @@ Full-stack software development, enterprise data integration and manufacturing w
 
 **Competencies:** SQL · Backend processing · Filtering · Reporting
 
-**Evidence:** Not published. Suitable supporting material: Approved report with anonymized work order records.
+**Evidence:** See the corresponding gallery on the portfolio website for any authorized images. Suggested supporting material: Approved report with anonymized work order records.
 
 ### 04. Warehouse & material traceability
 
@@ -89,7 +89,7 @@ Full-stack software development, enterprise data integration and manufacturing w
 
 **Competencies:** QR workflows · Relational data · Validation · Reconciliation
 
-**Evidence:** Not published. Suitable supporting material: Approved scan workflow or redacted traceability view.
+**Evidence:** See the corresponding gallery on the portfolio website for any authorized images. Suggested supporting material: Approved scan workflow or redacted traceability view.
 
 ### 05. Digital quality assurance
 
@@ -108,7 +108,7 @@ Full-stack software development, enterprise data integration and manufacturing w
 
 **Competencies:** Application logic · Digital forms · Data relationships · Validation
 
-**Evidence:** Not published. Suitable supporting material: Approved QA form or redacted review screen.
+**Evidence:** See the corresponding gallery on the portfolio website for any authorized images. Suggested supporting material: Approved QA form or redacted review screen.
 
 ### 06. ERP integration & automated reporting
 
@@ -128,7 +128,7 @@ Full-stack software development, enterprise data integration and manufacturing w
 
 **Competencies:** Backend programming · SQL · Data integration · Automation
 
-**Evidence:** Not published. Suitable supporting material: Approved redacted report and an authorized non-sensitive development or execution record.
+**Evidence:** See the corresponding gallery on the portfolio website for any authorized images. Suggested supporting material: Approved redacted report and an authorized non-sensitive development or execution record.
 
 ### 07. Printing plate request workflow
 
@@ -147,7 +147,7 @@ Full-stack software development, enterprise data integration and manufacturing w
 
 **Competencies:** Workflow logic · Data persistence · Reporting
 
-**Evidence:** Not published. Suitable supporting material: Approved redacted request or status view.
+**Evidence:** See the corresponding gallery on the portfolio website for any authorized images. Suggested supporting material: Approved redacted request or status view.
 
 ### 08. Shipment management dashboard
 
@@ -166,7 +166,7 @@ Full-stack software development, enterprise data integration and manufacturing w
 
 **Competencies:** Frontend · Backend logic · File handling · Data relationships
 
-**Evidence:** Not published. Suitable supporting material: Approved dashboard with shipment details removed.
+**Evidence:** See the corresponding gallery on the portfolio website for any authorized images. Suggested supporting material: Approved dashboard with shipment details removed.
 
 ### 09. Mobile learning management system
 
@@ -185,7 +185,7 @@ Full-stack software development, enterprise data integration and manufacturing w
 
 **Competencies:** Visual Studio · Android SDK · PostgreSQL · Application development
 
-**Evidence:** Not published. Suitable supporting material: Internship confirmation or authorized academic project material.
+**Evidence:** See the corresponding gallery on the portfolio website for any authorized images. Suggested supporting material: Internship confirmation or authorized academic project material.
 
 
 ## Technical competencies
@@ -202,3 +202,7 @@ AI and modern deployment practices are continuing learning interests, not claims
 This repository contains retrospective case studies and simplified conceptual workflows. It does not contain proprietary source code, real production data, employee or customer records, credentials or confidential architecture. Screenshots and other supporting materials are not represented as present unless actually published with permission. The documentation date is separate from the project development dates.
 
 [GitHub profile](https://github.com/bhavneetsingh-dev) · [LinkedIn](https://www.linkedin.com/in/bhavneet-singh-695ba42b6/)
+
+## Adding authorized evidence
+
+See the [evidence upload guide](assets/evidence/README.md). Each case study automatically displays correctly named PNG files uploaded to the evidence directory.
