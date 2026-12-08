@@ -15,9 +15,9 @@ Full-stack software development, enterprise data integration and manufacturing w
 
 ## Project case studies
 
-The website separates **P01 and P07 — featured projects with test-evidence galleries** from **seven additional narrative technical case studies**. The screenshots supplied for the featured projects are test captures; identifying fields are masked in public copies. Test captures demonstrate functionality, not actual production volumes or dates of original development. See the website for expanded backend workflows and captioned galleries.
+The website separates **Production Reporting & Automation and Printing Plate Request Management — featured projects with test-evidence galleries** from **seven additional narrative technical case studies**. The screenshots supplied for the featured projects are test captures; identifying fields are masked in public copies. Test captures demonstrate functionality, not actual production volumes or dates of original development. See the website for expanded backend workflows and captioned galleries.
 
-### 01. Production line reporting
+### Production line reporting
 
 **Context:** Professional · Manufacturing
 
@@ -35,9 +35,9 @@ The website separates **P01 and P07 — featured projects with test-evidence gal
 **Competencies:** Application development · SQL · Reporting logic · Data validation
 
 
-**Selected evidence — P01:** The existing operational time-card screen illustrates source records, not authorship of the ERP interface. The daily department workbook and email illustrate report generation and distribution. The reporting workflow involves source records, backend processing, SQL queries and scheduled report delivery. Production units must be interpreted separately.
+**Selected evidence — Production Reporting:** The existing operational time-card screen illustrates source records, not authorship of the ERP interface. The daily department workbook and email illustrate report generation and distribution. The reporting workflow involves source records, backend processing, SQL queries and scheduled report delivery. Production units must be interpreted separately.
 
-### 02. Employee leave management
+### Employee leave management
 
 **Context:** Professional · HR workflow
 
@@ -55,7 +55,7 @@ The website separates **P01 and P07 — featured projects with test-evidence gal
 **Competencies:** Frontend · Backend logic · Relational data · Notifications
 
 
-### 03. Work order management & analytics
+### Work order management & analytics
 
 **Context:** Professional · Operations
 
@@ -73,7 +73,7 @@ The website separates **P01 and P07 — featured projects with test-evidence gal
 **Competencies:** SQL · Backend processing · Filtering · Reporting
 
 
-### 04. Warehouse & material traceability
+### Warehouse & material traceability
 
 **Context:** Professional · Inventory
 
@@ -91,7 +91,7 @@ The website separates **P01 and P07 — featured projects with test-evidence gal
 **Competencies:** QR workflows · Relational data · Validation · Reconciliation
 
 
-### 05. Digital quality assurance
+### Digital quality assurance
 
 **Context:** Professional · Quality
 
@@ -109,7 +109,7 @@ The website separates **P01 and P07 — featured projects with test-evidence gal
 **Competencies:** Application logic · Digital forms · Data relationships · Validation
 
 
-### 06. ERP integration & automated reporting
+### ERP integration & automated reporting
 
 **Context:** Professional · Featured project
 
@@ -128,7 +128,7 @@ The website separates **P01 and P07 — featured projects with test-evidence gal
 **Competencies:** Backend programming · SQL · Data integration · Automation
 
 
-### 07. Printing plate request workflow
+### Printing plate request workflow
 
 **Context:** Professional · Prepress
 
@@ -146,9 +146,9 @@ The website separates **P01 and P07 — featured projects with test-evidence gal
 **Competencies:** Workflow logic · Data persistence · Reporting
 
 
-**Selected evidence — P07:** The request form, management dashboard, approval notification and daily reporting workbook illustrate request capture, database-backed status management, review and notification workflows, purchase-order tracking and scheduled reporting. Prepress places orders in the ERP; the application supports tracking and notification, rather than claiming automatic ERP purchase orders.
+**Selected evidence — Printing Plate Management:** The request form, management dashboard, approval notification and daily reporting workbook illustrate request capture, database-backed status management, review and notification workflows, purchase-order tracking and scheduled reporting. Prepress places orders in the ERP; the application supports tracking and notification, rather than claiming automatic ERP purchase orders.
 
-### 08. Shipment management dashboard
+### Shipment management dashboard
 
 **Context:** Professional · Logistics
 
@@ -166,7 +166,7 @@ The website separates **P01 and P07 — featured projects with test-evidence gal
 **Competencies:** Frontend · Backend logic · File handling · Data relationships
 
 
-### 09. Mobile learning management system
+### Mobile learning management system
 
 **Context:** Academic · Internship
 
@@ -206,4 +206,4 @@ This repository contains retrospective case studies and simplified conceptual wo
 
 ## Adding authorized evidence
 
-See the [evidence upload guide](assets/evidence/README.md). Only P01 and P07 display correctly named PNG files uploaded to the evidence directory. The remaining projects are narrative case studies.
+See the [evidence upload guide](assets/evidence/README.md). Only the two featured projects display correctly named PNG files uploaded to the evidence directory. The remaining projects are narrative case studies.
