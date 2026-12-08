@@ -15,6 +15,8 @@ Full-stack software development, enterprise data integration and manufacturing w
 
 ## Project case studies
 
+P01 and P07 are the selected projects for detailed evidence. All other projects are narrative technical case studies. See the website for the expanded backend workflows and captioned galleries.
+
 ### 01. Production line reporting
 
 **Context:** Professional · Manufacturing
@@ -32,7 +34,8 @@ Full-stack software development, enterprise data integration and manufacturing w
 
 **Competencies:** Application development · SQL · Reporting logic · Data validation
 
-**Evidence:** See the corresponding gallery on the portfolio website for any authorized images. Suggested supporting material: Approved operator entry screen and corresponding generated report.
+
+**Selected evidence — P01:** The existing operational time-card screen illustrates source records, not authorship of the ERP interface. The daily department workbook and email illustrate report generation and distribution. The reporting workflow involves source records, backend processing, SQL queries and scheduled report delivery. Production units must be interpreted separately.
 
 ### 02. Employee leave management
 
@@ -51,7 +54,6 @@ Full-stack software development, enterprise data integration and manufacturing w
 
 **Competencies:** Frontend · Backend logic · Relational data · Notifications
 
-**Evidence:** See the corresponding gallery on the portfolio website for any authorized images. Suggested supporting material: Approved, anonymized calendar or reporting screen.
 
 ### 03. Work order management & analytics
 
@@ -70,7 +72,6 @@ Full-stack software development, enterprise data integration and manufacturing w
 
 **Competencies:** SQL · Backend processing · Filtering · Reporting
 
-**Evidence:** See the corresponding gallery on the portfolio website for any authorized images. Suggested supporting material: Approved report with anonymized work order records.
 
 ### 04. Warehouse & material traceability
 
@@ -89,7 +90,6 @@ Full-stack software development, enterprise data integration and manufacturing w
 
 **Competencies:** QR workflows · Relational data · Validation · Reconciliation
 
-**Evidence:** See the corresponding gallery on the portfolio website for any authorized images. Suggested supporting material: Approved scan workflow or redacted traceability view.
 
 ### 05. Digital quality assurance
 
@@ -108,7 +108,6 @@ Full-stack software development, enterprise data integration and manufacturing w
 
 **Competencies:** Application logic · Digital forms · Data relationships · Validation
 
-**Evidence:** See the corresponding gallery on the portfolio website for any authorized images. Suggested supporting material: Approved QA form or redacted review screen.
 
 ### 06. ERP integration & automated reporting
 
@@ -128,7 +127,6 @@ Full-stack software development, enterprise data integration and manufacturing w
 
 **Competencies:** Backend programming · SQL · Data integration · Automation
 
-**Evidence:** See the corresponding gallery on the portfolio website for any authorized images. Suggested supporting material: Approved redacted report and an authorized non-sensitive development or execution record.
 
 ### 07. Printing plate request workflow
 
@@ -147,7 +145,8 @@ Full-stack software development, enterprise data integration and manufacturing w
 
 **Competencies:** Workflow logic · Data persistence · Reporting
 
-**Evidence:** See the corresponding gallery on the portfolio website for any authorized images. Suggested supporting material: Approved redacted request or status view.
+
+**Selected evidence — P07:** The request form, management dashboard, approval notification and daily reporting workbook illustrate request capture, database-backed status management, review and notification workflows, purchase-order tracking and scheduled reporting. Prepress places orders in the ERP; the application supports tracking and notification, rather than claiming automatic ERP purchase orders.
 
 ### 08. Shipment management dashboard
 
@@ -166,7 +165,6 @@ Full-stack software development, enterprise data integration and manufacturing w
 
 **Competencies:** Frontend · Backend logic · File handling · Data relationships
 
-**Evidence:** See the corresponding gallery on the portfolio website for any authorized images. Suggested supporting material: Approved dashboard with shipment details removed.
 
 ### 09. Mobile learning management system
 
@@ -185,7 +183,6 @@ Full-stack software development, enterprise data integration and manufacturing w
 
 **Competencies:** Visual Studio · Android SDK · PostgreSQL · Application development
 
-**Evidence:** See the corresponding gallery on the portfolio website for any authorized images. Suggested supporting material: Internship confirmation or authorized academic project material.
 
 
 ## Technical competencies
@@ -205,4 +202,4 @@ This repository contains retrospective case studies and simplified conceptual wo
 
 ## Adding authorized evidence
 
-See the [evidence upload guide](assets/evidence/README.md). Each case study automatically displays correctly named PNG files uploaded to the evidence directory.
+See the [evidence upload guide](assets/evidence/README.md). Only P01 and P07 display correctly named PNG files uploaded to the evidence directory. The remaining projects are narrative case studies.
